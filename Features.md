@@ -93,7 +93,7 @@
 ![all_charts4_zoom](https://github.com/ari99/backtest_visualization/assets/20653996/3072c6b4-3c09-44b7-8b21-d1ec3f67e812)
 
 ### Change Chart Type
-
+**Choose Area, Line, Column, Scatter, or Bar chart type**
 ![all_charts5_change_chart_type](https://github.com/ari99/backtest_visualization/assets/20653996/c7839897-1ade-4a09-8f9c-38d201d8f0d9)
 
 
