@@ -133,7 +133,7 @@
 ![stock3_change_indicator_params](https://github.com/ari99/backtest_visualization/assets/20653996/e555f5af-d902-4b90-8ad4-c6bf33950505)
 
 ### Compare Backtest Statistics with Stock Chart
-**Add any backtest statistic chart to the stock chart. When you hold your mouse over a the chart, all relevant data across all charts is presented.**
+**Add any backtest statistic chart to the stock chart. When you hold your mouse over a chart, all relevant data across all charts is presented.**
 ![stock4_compare_backtest_statistics_with_stock_chart](https://github.com/ari99/backtest_visualization/assets/20653996/5bc551c3-5bb3-4086-8b6d-e1e79b775742)
 
 ### Add Order Flags
