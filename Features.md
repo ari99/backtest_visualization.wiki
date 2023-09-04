@@ -22,6 +22,9 @@
 
 
 # Main Menu
+**Separate tables of statistics and order history for each backtest, tables with combined data across backtests, charts of backtest data, and charts and data combined with stock charting**
+
+
 ![MainMenu](https://github.com/ari99/backtest_visualization/assets/20653996/e9f0fd0a-ab91-43ef-b6b0-a7e4ad93928f)
 
 # Separate Tables
