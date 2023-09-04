@@ -19,6 +19,20 @@
 * [Zoom Chart](#zoom-chart)
 * [Change Chart Type](#change-chart-type)
 
+[All Stock Chart](#all-stock-chart)
+* [Overlays](#overlays)
+* [Oscillators](#oscillators)
+* [Change Indicator Parameters](#change-indicator-parameters)
+* [Compare Backtest Statistics with Stock Chart](#compare-backtest-statistics-with-stock-chart)
+* [Add Order Flags](#add-order-flags)
+* [View Order Information](#view-order-information)
+* [Save and Load Settings](#save-and-load-settings)
+* [Graph Many](#graph-many)
+* [Highlight Series](#highlight-series)
+* [Add or Remove Series](#add-or-remove-series)
+* [Change Chart Type of Series](#change-chart-type-of-series)
+
+
 
 
 # Main Menu
@@ -100,6 +114,61 @@
 ![all_charts5_change_chart_type](https://github.com/ari99/backtest_visualization/assets/20653996/c7839897-1ade-4a09-8f9c-38d201d8f0d9)
 
 
+# All Stock Chart
+**This section allows you to combine any backtest statistic, oscillator, overlay, or order flags all on the same chart.**
+
+### Overlays
+**Add or Remove as many Overlays as you would like**
+
+![stock1_add_remove_overlay](https://github.com/ari99/backtest_visualization/assets/20653996/d94d87d8-e9dc-40a4-bccd-0d6769c36ab0)
+
+### Oscillators
+**Add or Remove as many Oscillators as you would like**
+
+![stock2_add_remove_oscillators](https://github.com/ari99/backtest_visualization/assets/20653996/37402af6-1333-4f79-bb7d-4ae015b2ecb8)
+
+
+### Change Indicator Parameters
+**For example here we change the SMA period to 100**
+![stock3_change_indicator_params](https://github.com/ari99/backtest_visualization/assets/20653996/e555f5af-d902-4b90-8ad4-c6bf33950505)
+
+### Compare Backtest Statistics with Stock Chart
+**Add any backtest statistic chart to the stock chart. When you hold your mouse over a the chart, all relevant data across all charts is presented.**
+![stock4_compare_backtest_statistics_with_stock_chart](https://github.com/ari99/backtest_visualization/assets/20653996/5bc551c3-5bb3-4086-8b6d-e1e79b775742)
+
+### Add Order Flags
+**Add order flags to any series. The orders can come from any of your loaded backtests.**
+
+![stocks5_add_order_info_from_any_backtest_to_any_charted_series](https://github.com/ari99/backtest_visualization/assets/20653996/416c6284-6704-46a2-81f5-dbf0d6a65bac)
+
+### View Order Information
+**View tags and notes associated with each order by holding your mouse over an order flag. You can see why each order was placed, and confirm your algorithm is doing what you intended. For example here this order was due to a risk control on the amount of drawdown we accept so we perform a Buy to liquidate a previously held Short position**
+
+![stocks6_view_tags_and_notes_from_algorithm](https://github.com/ari99/backtest_visualization/assets/20653996/e73ad46b-36b9-48fd-aca4-df539262bca2)
+
+
+### Save and Load Settings
+**Save how your current chart is set up and load the settings again in later on. Also predefined Zoom periods is shown, and there is another draggable zoom feature at the bottom of the stock chart**
+![stocks7_save_and_load_chart_settings](https://github.com/ari99/backtest_visualization/assets/20653996/e84ca59e-e516-4845-900d-e45ee9217640)
+![Screen Shot 2023-09-03 at 10 14 31 PM](https://github.com/ari99/backtest_visualization/assets/20653996/36afe496-8533-443b-a841-88d1b15713fc)
+
+### Graph Many
+**Graph as many backtest statistics, oscillators, or overlays as you would like. View all the data at once.**
+![stocks8_graph_as_many_as_like](https://github.com/ari99/backtest_visualization/assets/20653996/7bc9cf0e-98e0-41ec-b1fc-ff9d9db536bd)
+
+### Highlight Series
+**Highlight a series by holding your mouse over it.**
+![stocks9_highlight_series](https://github.com/ari99/backtest_visualization/assets/20653996/310c1a82-7255-48e0-ae8d-cc85f37e076c)
+
+### Add Or Remove Series
+**Add or remove any series by clicking the name of the series in the key at the bottom of the chart**
+![stocks10_display_hide_any_series](https://github.com/ari99/backtest_visualization/assets/20653996/173cac67-b4ad-42db-a24a-3a9174c46d4c)
+**Can also click the delete button in the settings panel to remove a series.**
+![Screen Shot 2023-09-03 at 10 21 17 PM](https://github.com/ari99/backtest_visualization/assets/20653996/86dc518e-e463-4879-bc2d-24430139b43f)
+
+### Change Chart Type of Series
+**Change the chart type of any series. For example here we change the chart type of each of the drawdown statistics for each backtest loaded.**
+![stocks11_change_chart_type_of_any_series](https://github.com/ari99/backtest_visualization/assets/20653996/15749d6b-2c84-438b-8844-1783c8aa5ed2)
 
 
 
